@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Biodata Syaqui Atahtyay</title>
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+    <header class="hero">
+        <h1>🧑‍💻 Biodata Diri</h1>
+        <p>Website biodata native (PHP + HTML + CSS + JS)</p>
+        <nav>
+            <a href="index.php">Biodata</a>
+            <a href="jadwal-pelajaran.php">Jadwal Pelajaran</a>
+            <a href="jadwal-piket.php">Jadwal Piket</a>
+        </nav>
+    </header>
+
+    <main class="container">
+        <section class="card profile-grid">
+            <div>
+                <h2>📌 Informasi Pribadi</h2>
+                {{BIODATA_ITEMS}}
+            </div>
+            <div class="foto-wrap">
+                <h2>📷 Foto</h2>
+                <img src="{{FOTO_PATH}}" alt="Foto Syaqui Atahtyay" class="foto-profil">
+            </div>
+        </section>
+
+        <section class="card">
+            <h2>🎯 Keinginan 10 Tahun Lagi</h2>
+            <p class="quote">{{KEINGINAN_10_TAHUN}}</p>
+        </section>
+
+        <section class="card">
+            <h2>🕹️ Hobi (List 1, 2, 3)</h2>
+            {{HOBI_LIST}}
+        </section>
+
+        <section class="card">
+            <h2>💡 Skills (Range)</h2>
+            {{SKILLS_RANGE}}
+        </section>
+
+        <section class="card two-cols">
+            <div>
+                <h2>🍱 Makanan Favorit (Persegi)</h2>
+                {{MAKANAN_LIST}}
+            </div>
+            <div>
+                <h2>🥤 Minuman Favorit (A, B, C)</h2>
+                {{MINUMAN_LIST}}
+            </div>
+        </section>
+
+        <section class="card">
+            <h2>🎓 Riwayat Pendidikan</h2>
+            {{RIWAYAT_TABLE}}
+        </section>
+
+        <section class="card motto-wrap">
+            <div id="motto-text">{{MOTTO_HIDUP}}</div>
+        </section>
+    </main>
+
+    <script src="assets/js/script.js"></script>
+</body>
+</html>
